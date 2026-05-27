@@ -1,3 +1,6 @@
+<<<<<<< HEAD
+# Demo-Credit-Test
+=======
 # Demo Credit Wallet Service
 
 A TypeScript Node.js wallet MVP for the Demo Credit mobile lending assessment. Borrowers can receive loan disbursements and send repayments through a wallet backed by MySQL, with onboarding guarded by the Lendsqr Adjutor Karma blacklist.
@@ -408,3 +411,4 @@ Without an API key, Karma checks are skipped for local development.
 - Zod
 - Jest
 - Supertest
+>>>>>>> 801916f (Initial commit: Demo Credit wallet service MVP)

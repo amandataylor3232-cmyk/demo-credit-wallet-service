@@ -1,0 +1,28 @@
+# Replace SERVICE_NAME with: <your-name>-lendsqr-be-test
+# Deploy URL: https://<your-name>-lendsqr-be-test.onrender.com
+services:
+  - type: web
+    name: your-name-lendsqr-be-test
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    preDeployCommand: npm run migrate:prod
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: ADJUTOR_BASE_URL
+        value: https://adjutor.lendsqr.com/v2
+      - key: DB_HOST
+        sync: false
+      - key: DB_PORT
+        sync: false
+      - key: DB_USER
+        sync: false
+      - key: DB_PASSWORD
+        sync: false
+      - key: DB_NAME
+        sync: false
+      - key: ADJUTOR_API_KEY
+        sync: false
